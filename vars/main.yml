@@ -17,6 +17,14 @@ _investigate_packages:
     - bash
     - bash-completion
     - screen
+  Archlinux:
+    - net-tools
+    - tcpdump
+    - inetutils
+    - bash
+    - bash-completion
+    - curl
+    - screen
   Debian:
     - net-tools
     - tcpdump
